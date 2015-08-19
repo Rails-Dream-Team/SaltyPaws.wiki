@@ -1,4 +1,4 @@
- ### 8/17
+### 8/17
 
   * Planned app structure with teammates, and sorted MVP.
   * Generated a basic new Rails app with all gems needed for the project.
