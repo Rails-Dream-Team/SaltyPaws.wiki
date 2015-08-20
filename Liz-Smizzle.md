@@ -1,5 +1,7 @@
 ### Fri Aug 21
   - **Yesterday**  
+    - got redis running on heroku, which resolved some (but not all) of the forum issues
+    - researched mailer addons to use in lieu of mandrill (as it's no longer free)
     - .
     - .
     - _Problems:_ 
