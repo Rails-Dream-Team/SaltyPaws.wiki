@@ -1,6 +1,6 @@
-### Wednesday, 19th
+## Wednesday, 19th
 
-## Yesterday
+### Yesterday
 * Created models, controllers, and tests for:
   * Organizations
   * Organazation_users
@@ -9,6 +9,6 @@
   * Colonies
   * Colony_users
 
-## Today
+### Today
 * Create models, controllers, and tests for Users
 * Update User table with extra user profile attributes 
