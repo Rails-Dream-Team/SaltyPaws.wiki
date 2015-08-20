@@ -1,14 +1,16 @@
 ### Fri Aug 21
   - **Yesterday**  
-    - 
-    - 
+    - .
+    - .
     - _Problems:_ 
-      - 
-      - 
+      - .
+      - .
   - **Today**
-    - 
-    - 
+    - .
+    - .
+
 ---
+
 ### Thurs Aug 20
   - **Yesterday**  
     - Spent more hours looking into the errors surrounding the forum. Some progress made, particularly with the interference with our main app styles, but the forum is still not functional on heroku. 
@@ -19,8 +21,9 @@
       - We had some pretty big merge conflicts as a team, but everybody pitched in and we got them resolved.
       - This forum business took over my day, and not much good came of it.
   - **Today**
-    - Still trucking along with the forum
+    - Still trucking along with the forum.
     - If no progress is made with ^ by midday, will take a break and start work on the mailers (registration first, then notification to colony owners)
+
 ---
 
 ### Wed Aug 19
