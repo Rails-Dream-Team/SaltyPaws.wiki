@@ -1,7 +1,6 @@
-### Fri Aug 21
+### Mon Aug 23
   - **Yesterday**  
-    - got redis running on heroku, which resolved some (but not all) of the forum issues
-    - researched mailer addons to use in lieu of mandrill (as it's no longer free)
+    - .
     - .
     - .
     - _Problems:_ 
@@ -10,6 +9,23 @@
   - **Today**
     - .
     - .
+
+---
+
+### Fri Aug 21
+  - **Yesterday**  
+    - got redis running on heroku, which resolved some (but not all) of the forum issues
+    - researched mailer addons to use in lieu of mandrill (as it's no longer free)
+    - spent a stupid amount of the day banging my head on the keyboard, à la ![](http://i.imgur.com/u3lWw.gif)
+    - _Problems:_ 
+      - redis errors
+      - celluloid/sidekiq errors
+      - more forum errors
+  - **Today**
+    - implement active admin
+    - fix build errors caused by active admin implementation (yay)
+    - add functionality to active admin feature?
+    - add front end features for organizations
 
 ---
 
