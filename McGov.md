@@ -25,6 +25,8 @@
 
  ## 8/20
 
+  * Read up on react-google-maps
+  * Begin setting up files for react integration
   * Contemplate life
 
  ## 8/21
