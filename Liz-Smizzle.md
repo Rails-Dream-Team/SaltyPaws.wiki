@@ -24,8 +24,9 @@
   - **Today**
     - implement active admin
     - fix build errors caused by active admin implementation (yay)
-    - add functionality to active admin feature?
     - add front end features for organizations
+    - add functionality to active admin feature?
+
 
 ---
 
