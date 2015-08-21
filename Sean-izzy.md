@@ -16,5 +16,14 @@
   * Will continue to work on the colony reporting form via html
   * Need to figure out how to get the pundit gem working to wall of certain things
 
+### 8/20
+
+  * Was down and out with a migraine
+
+### 8/21
+  
+  * Tinkered with the navbar, but didn't get much done with a migraine
+  * I will finish the navbar today, and maybe move into react stuff
+  * N/A
  
 
