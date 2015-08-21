@@ -20,3 +20,15 @@
   * Possibly work on HTML form for volunteer sign up.
   * Looking to figure out how to have images in the Heroku app.
   * Research Pundit gem for authorization.
+
+## 8/20 - 8/21
+
+ ### 8/20
+
+  * Contemplate life
+
+ ### 8/21
+
+  * Set up React folders
+  * Begin writing out all necessary React pages
+
