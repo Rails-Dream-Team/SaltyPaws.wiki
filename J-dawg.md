@@ -1,3 +1,17 @@
+## Friday, August 21st
+
+### Yesterday
+* Did a small amount of research on Pundit
+* Got basics of ActionMailer set up
+  *Problem: Deliver Now works, but Deliver Later is not.
+* Researched Mail services and settled on SendGrid. Signed up and am ready to add it into our program once the delivery glitch is worked out.
+
+### Today
+* Fix ActionMailer (may need Liz's help)
+* Implement SendGrid
+* Possibly get MailForm set up.
+
+
 ## Thursday, August 20th
 
 ### Yesterday
