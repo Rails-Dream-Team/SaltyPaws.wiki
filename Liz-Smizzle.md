@@ -1,6 +1,6 @@
 ### Mon Aug 23
-  - **Yesterday**  
-    - .
+  - **Weekend**  
+    - removed thredded from the project - this immediately resolved most errors I was seeing in local server and heroku logs. 
     - .
     - .
     - _Problems:_ 
