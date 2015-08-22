@@ -1,3 +1,17 @@
+## Saturday, August 22nd
+
+### Yesterday
+* Turns out I was not running my server stuff correctly, and ActionMailer was actually functioning properly
+* Got SendGrid set up on Heroku, but wasn't sure it was working as my test email was never sent
+* Decided to implement direct mailing of submitted volunteer forms without the help of a gem.
+  * Got things set up with model, controller, mailer pretty easily.
+  * Ran into a problem with displaying checkboxed info in the mailer and spend an obscene amount of time reseaching that.
+
+### Today
+* I have already been victorious! Checkbox issue solved AND SendGrid is working as I was able to send a volunteer questionnaire this morning.
+*I will spend time setting up our other direct mail form (report a colony)
+
+
 ## Friday, August 21st
 
 ### Yesterday
