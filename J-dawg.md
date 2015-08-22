@@ -9,7 +9,7 @@
 
 ### Today
 * I have already been victorious! Checkbox issue solved AND SendGrid is working as I was able to send a volunteer questionnaire this morning.
-*I will spend time setting up our other direct mail form (report a colony)
+* I will spend time setting up our other direct mail form (report a colony)
 
 
 ## Friday, August 21st
