@@ -1,7 +1,7 @@
 ### Mon Aug 23
   - **Weekend**  
     - removed thredded from the project - this immediately resolved most errors I was seeing in local server and heroku logs. 
-    - .
+    - added some styles for the organization views
     - .
     - _Problems:_ 
       - .
