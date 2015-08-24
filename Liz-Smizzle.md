@@ -5,7 +5,7 @@
     - laid groundwork (data-side) for basic message boards
   - **Today**
     - My goal is to, by the end of the day, have the ability to post a lost or found topic to the site through the UI
-    - .
+    - There have been issues retrieving JSON for a single user instance, so I will help Jamie/Sean investigate that.
 
 ---
 
