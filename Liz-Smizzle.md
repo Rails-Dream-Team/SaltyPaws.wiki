@@ -1,13 +1,10 @@
 ### Mon Aug 23
   - **Weekend**  
     - removed thredded from the project - this immediately resolved most errors I was seeing in local server and heroku logs. 
-    - added some styles for the organization views
-    - .
-    - _Problems:_ 
-      - .
-      - .
+    - added some styles for the organization views and devise forms
+    - laid groundwork (data-side) for basic message boards
   - **Today**
-    - .
+    - My goal is to, by the end of the day, have the ability to post a lost or found topic to the site through the UI
     - .
 
 ---
