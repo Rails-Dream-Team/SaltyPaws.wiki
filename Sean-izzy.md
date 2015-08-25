@@ -26,4 +26,11 @@
   * I will finish the navbar today, and maybe move into react stuff
   * N/A
  
+### 8/24
+
+  * Reactified and Edified User Profile
+  * I will work out kinks in the User Profile and begin working on responsive stuff
+  * No problems here
+
+
 
