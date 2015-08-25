@@ -1,4 +1,15 @@
-### Mon Aug 22
+### Tue Aug 25
+  - **Yesterday**  
+    - . 
+    - .
+    - .
+  - **Today**
+    - .
+    - .
+
+---
+
+### Mon Aug 24
   - **Weekend**  
     - removed thredded from the project - this immediately resolved most errors I was seeing in local server and heroku logs. 
     - added some styles for the organization views and devise forms
