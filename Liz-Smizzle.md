@@ -1,11 +1,10 @@
 ### Tue Aug 25
   - **Yesterday**  
-    - . 
-    - .
-    - .
+    - Basic, un-styled message boards were deployed.
+    - debugged some react things with Sean & Jamie.
   - **Today**
-    - .
-    - .
+    - Applying simple styling to the html msg board views
+    - Taking the afternoon to start on a separate assignment
 
 ---
 
