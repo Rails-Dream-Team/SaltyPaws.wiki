@@ -1,3 +1,13 @@
+## Monday, August 24th
+
+### Yesterday
+* Played with React, but didn't get anything ready to merge
+
+### Today
+* Decided to pull back on the React stuff to get what we have now up to par in hopes of having MVP ready to show off on Wednesday.
+* Styled my previously completed mailer forms
+* Fixed minor style issues across the site
+
 ## Saturday, August 22nd
 
 ### Yesterday
@@ -5,7 +15,7 @@
 * Got SendGrid set up on Heroku, but wasn't sure it was working as my test email was never sent
 * Decided to implement direct mailing of submitted volunteer forms without the help of a gem.
   * Got things set up with model, controller, mailer pretty easily.
-  * Ran into a problem with displaying checkboxed info in the mailer and spend an obscene amount of time reseaching that.
+  * Ran into a problem with displaying checkboxed info in the mailer and spend an obscene amount of time researching that.
 
 ### Today
 * I have already been victorious! Checkbox issue solved AND SendGrid is working as I was able to send a volunteer questionnaire this morning.
