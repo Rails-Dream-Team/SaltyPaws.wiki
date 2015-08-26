@@ -1,3 +1,13 @@
+### Wed Aug 26
+  - **Yesterday**  
+    - Spent most of the day trying to style the msg boards and resolve bugs therein
+  - **Today**
+    - Practice demo with the team
+    - Continue styling message boards
+    - Decide if the boards should use React or not (probably going to steal Sean to talk that through)
+
+---
+
 ### Tue Aug 25
   - **Yesterday**  
     - Basic, un-styled message boards were deployed.
@@ -64,4 +74,3 @@
   - **Today**
     - Spend more time looking into the errors surrounding the forum es6 files. The 'fix' that allows us to successfully precompile causes a loss of a lot of the functionality provided by Thredder. No bueno. 
     - The team plan for the day is: (1) to be able to create colonies through the app and (2) allow user sign in and sign up through the app. I will work with Ryan a bit on the user sign in/registration. 
-
