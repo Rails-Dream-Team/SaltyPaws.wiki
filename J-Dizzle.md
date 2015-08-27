@@ -1,10 +1,32 @@
+## Thursday, August 27th
+
+### Yesterday
+* Demo
+* Learned about Paranoia Gem and implemented it for Users
+
+### Today
+* Implementing Paranoia for other models
+* Do other things
+
+## Wednesday, August 26th
+
+### Yesterday
+* Tackled any lacking css to make things look uniform for demo
+
+### Today
+* Demo
+* Job Talk
+* Planning
+
+###
+
 ## Tuesday, August 25th
 
 ### Yesterday
 * Forgot to add my wiki until the end of the day, so see below for all I accomplished yesterday
 
 ### Today
-* Spiffy up things and plan for tomorrows first demo
+* Spiffy up things and plan for tomorrow's first demo
 
 ## Monday, August 24th
 
