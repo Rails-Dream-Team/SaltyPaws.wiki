@@ -1,3 +1,13 @@
+### Thurs Aug 27
+  - **Yesterday**  
+    - After hearing Roberto's feedback, we decided not to actually work on the styles of specific features until we've overhauled the design of the whole site and refactored the css. 
+    - Required user authentication before all actions (except home index); updated tests to account for this change.
+  - **Today**
+    - I volunteered to start refactoring the css, so that's on deck I guess.
+    - I need to add more tests related to user authentication
+
+---
+
 ### Wed Aug 26
   - **Yesterday**  
     - Spent most of the day trying to style the msg boards and resolve bugs therein
