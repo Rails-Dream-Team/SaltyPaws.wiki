@@ -6,7 +6,7 @@
 
 ### Today
 * Implementing Paranoia for other models
-* Do other things
+* Trying to implement Pundit, but I don't really know what I'm doing.
 
 ## Wednesday, August 26th
 
