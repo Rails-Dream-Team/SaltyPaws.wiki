@@ -5,6 +5,7 @@
 
 ### Today
 * Liz is going to help me with Pundit so it will, no doubt, get done.
+* Also gonna do some minor tweaking with the rest of the team's css as they don't enjoy it nearly as much as me.
 
 ## Thursday, August 27th
 
