@@ -1,3 +1,16 @@
+### Fri Aug 28
+  - **Yesterday**  
+    - Most of the day was spent pulling highly-used styles into mixins. we still have some stylesheets that are repetitive (particularly when it comes to forms), so if time allows, we should clean that up. 
+    - Made some updates to general styles based on feedback from first practice demo.
+    - Added a lot of tests for user authentication and soft delete
+    - Did a little bit of prep to start adding React for the msg boards (json render of some board actions, plus tests)
+  - **Today**
+    - moar tests! (finish tests for user auth)
+    - add and test json render for remaining msg board actions
+    - if time allows, add ability for anonymous visitors to view lost & found
+
+---
+
 ### Thurs Aug 27
   - **Yesterday**  
     - After hearing Roberto's feedback, we decided not to actually work on the styles of specific features until we've overhauled the design of the whole site and refactored the css. 
