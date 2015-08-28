@@ -1,3 +1,11 @@
+## Friday, August 28th
+
+### Yesterday
+* Wasted all day on Pundit
+
+### Today
+* Liz is going to help me with Pundit so it will, no doubt, get done.
+
 ## Thursday, August 27th
 
 ### Yesterday
