@@ -7,6 +7,7 @@
   - **Today**
     - moar tests! (finish tests for user auth)
     - add and test json render for remaining msg board actions
+    - look into Pundit with Jamie
     - if time allows, add ability for anonymous visitors to view lost & found
 
 ---
