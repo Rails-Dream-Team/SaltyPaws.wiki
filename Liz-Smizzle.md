@@ -1,3 +1,17 @@
+### Mon Aug 31
+  - **Weekend**  
+    - Worked on active admin features Saturday; required some pretty big changes to the database
+    - Filled in model tests that were missing
+    - _Problems:_ 
+      - lost a fair amount of time trying to fix things I broke on heroku when messing with the db
+  - **Today**
+    - .
+    - .
+    - .
+    - .
+
+---
+
 ### Fri Aug 28
   - **Yesterday**  
     - Most of the day was spent pulling highly-used styles into mixins. we still have some stylesheets that are repetitive (particularly when it comes to forms), so if time allows, we should clean that up. 
