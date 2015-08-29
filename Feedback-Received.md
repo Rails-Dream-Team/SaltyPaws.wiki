@@ -28,6 +28,8 @@ _Just some Roberto knowledge being dropped_
 **Index**
  - add space between paragraphs and the buttons (bottom margin on content?)
 
+**Admin**
+ - mentioned we were using activeadmin in passing, and RoRo suggested we work on that and possible feature it in the demo
 
 ---
 
