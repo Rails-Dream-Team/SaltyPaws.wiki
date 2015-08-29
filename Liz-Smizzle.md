@@ -1,9 +1,13 @@
 ### Mon Aug 31
   - **Weekend**  
-    - Worked on active admin features Saturday; required some pretty big changes to the database
-    - Filled in model tests that were missing
+    [x] Worked on active admin features Saturday; required some pretty big changes to the database
+    [ ] Customize active admin views for msg board resources
+    [x] Sort msg board topics by latest post
+    [ ] Display L&F board to public
+    [x] Fill in model/controller tests
     - _Problems:_ 
       - lost a fair amount of time trying to fix things I broke on heroku when messing with the db
+      - trying to do too many things at once, leaving me error-prone and feeling unproductive
   - **Today**
     - .
     - .
