@@ -34,3 +34,8 @@
   * Set up React folders
   * Begin writing out all necessary React pages
 
+# 8/22 - 8/30
+
+* After much progress being made on populating user submitted data onto a Google Map, and being able to actually do that...I had to basically start from scratch and have React do it with each individual submit because of Google's Query limits.
+* The silver lining in all of this is the opportunity to refactor from the current spaghetti that has built up across the colony and map react files.
+* Woo
