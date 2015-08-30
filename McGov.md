@@ -38,4 +38,6 @@
 
 * After much progress being made on populating user submitted data onto a Google Map, and being able to actually do that...I had to basically start from scratch and have React do it with each individual submit because of Google's Query limits.
 * The silver lining in all of this is the opportunity to refactor from the current spaghetti that has built up across the colony and map react files.
+* Also, I get work a bit more with the database (i.e. adding more columns to an existing table) and write requisite tests.
+* I think I also broke something on the Heroku build, so Liz probably hates me.
 * Woo
