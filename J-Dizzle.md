@@ -1,3 +1,16 @@
+## Saturday, August 29th
+
+### Yesterday
+* Added all pundit policy files, but left everything wide open
+* Spiffied up Sean's already spiffy nav bar. It has now reached super spiffy status
+* Acted as rubber ducky for Liz ;)
+* Took time to learn about portfolios
+
+### Today
+* Pundit, if I never hear that word again...
+ * Problem: basic one to many associations are easy peasy, but those through a join table, I can't figure out how to restrict a policy to the creator of a colony or organization
+* Tweaked some more CSS. Gotta have the site on point for demo day!
+
 ## Friday, August 28th
 
 ### Yesterday
