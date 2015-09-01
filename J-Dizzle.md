@@ -1,3 +1,12 @@
+## Tuesday, September 1
+
+### Yesterday
+* Worked on styles for the colony index and edit form as well as the organization edit page
+* Wrote lost and found message board guidelines
+
+### Today
+* Styled Organization Show page
+
 ## Saturday, August 29th
 
 ### Yesterday
