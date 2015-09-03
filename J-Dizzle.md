@@ -1,3 +1,9 @@
+## Wednesday, September 2
+
+### Today
+* We went a little crazy and tried our best to implement responsiveness for mobile. We already had things looking good down to about 500px, but we wanted to go smaller.
+* Also spiffied up the Colony show page.
+
 ## Tuesday, September 1
 
 ### Yesterday
